@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đèn Kéo Quân</title>
+<style>
+body{margin:0;background:#111;color:white;text-align:center;font-family:Arial}
+.scene{width:300px;height:300px;margin:50px auto;perspective:1000px}
+.carousel{width:100%;height:100%;position:relative;transform-style:preserve-3d;animation:rotate 12s linear infinite}
+.carousel:hover{animation-play-state:paused}
+.face{position:absolute;width:200px;height:250px;left:50px;top:20px}
+.face img{width:100%;height:100%;object-fit:cover;border:3px solid #fff;border-radius:10px}
+.face:nth-child(1){transform:rotateY(0deg) translateZ(200px)}
+.face:nth-child(2){transform:rotateY(60deg) translateZ(200px)}
+.face:nth-child(3){transform:rotateY(120deg) translateZ(200px)}
+.face:nth-child(4){transform:rotateY(180deg) translateZ(200px)}
+.face:nth-child(5){transform:rotateY(240deg) translateZ(200px)}
+.face:nth-child(6){transform:rotateY(300deg) translateZ(200px)}
+@keyframes rotate{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
+.exam img{width:80%;max-width:700px}
+</style>
+</head>
+<body>
+<h1>ĐÈN KÉO QUÂN</h1>
+<div class="scene"><div class="carousel">
+<div class="face"><img src="images/1.jpg"></div>
+<div class="face"><img src="images/2.jpg"></div>
+<div class="face"><img src="images/3.jpg"></div>
+<div class="face"><img src="images/4.jpg"></div>
+<div class="face"><img src="images/5.jpg"></div>
+<div class="face"><img src="images/6.jpg"></div>
+</div></div>
+<h2>Kết quả bài tập 18 - Trắc nghiệm</h2>
+<div class="exam"><img src="images/tracnghiem.jpg"></div>
+</body>
+</html>
